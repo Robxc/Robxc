@@ -1,8 +1,8 @@
-<a href="https://robert-showcase.vercel.app"><img src="banner.png" alt="Robert: developer, motion and graphics. Open the portfolio." width="100%"></a>
+<a href="https://robert-showcase.vercel.app"><img src="banner.png" alt="Robert: developer and creative designer. Open the portfolio." width="100%"></a>
 
 # Hi, I'm Robert
 
-I'm a software engineer and visual designer. I build web and mobile apps, from the interface to the backend, and design the graphics and motion that go with them. I also work on systems integration, and freelance as **Xtrem**.
+I'm a software engineer and creative designer. I build web and mobile apps, from the interface to the backend, and design the graphics and motion that go with them. I also work on systems integration, and freelance as **Xtrem**.
 
 **[See my portfolio](https://robert-showcase.vercel.app)** · [Email me](mailto:iamjohn.roberts12@gmail.com)
 
