@@ -1,0 +1,25 @@
+<a href="https://robert-showcase.vercel.app"><img src="banner.png" alt="Robert: developer, motion and graphics. Open the portfolio." width="100%"></a>
+
+# Hi, I'm Robert
+
+I'm a software engineer and visual designer. I build web and mobile apps, from the interface to the backend, and design the graphics and motion that go with them. I also work on systems integration, and freelance as **Xtrem**.
+
+**[See my portfolio](https://robert-showcase.vercel.app)** · [Email me](mailto:iamjohn.roberts12@gmail.com)
+
+## Selected work
+
+| Project | What I did |
+| --- | --- |
+| [Fornax Suites](https://robert-showcase.vercel.app/work/fornax-suites) | UI/UX design and frontend development |
+| [GamePulse](https://robert-showcase.vercel.app/work/gamepulse) | Frontend development, in a collaboration powered by Spacelabs Technology |
+| [Escape to Paradise](https://robert-showcase.vercel.app/work/escape-to-paradise) | Motion graphics |
+| [Logo design](https://robert-showcase.vercel.app/work/logo-design) | Six brand logos |
+
+Client code stays private, so these links open the case studies and working demos.
+
+## What I use
+
+- **Frontend:** JavaScript, TypeScript, React, Next.js, Angular
+- **Mobile:** React Native, Expo, Flutter
+- **Backend:** Node.js, NestJS, PHP, Laravel, Python
+- **Design and motion:** Figma, Illustrator, Photoshop, After Effects, DaVinci Resolve
