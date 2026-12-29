@@ -1,4 +1,4 @@
-<a href="https://robert-showcase.vercel.app"><img src="banner.png" alt="Robert: developer and creative designer. Open the portfolio." width="100%"></a>
+<a href="https://robert-showcase.vercel.app"><img src="banner.jpg" alt="Code gives it a spine. Motion gives it a pulse. Design gives it a soul. Open the portfolio of Robert, also known as Xtrem." width="100%"></a>
 
 # Hi, I'm Robert
 
