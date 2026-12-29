@@ -21,5 +21,5 @@ Client code stays private, so these links open the case studies and working demo
 
 - **Frontend:** JavaScript, TypeScript, React, Next.js, Angular
 - **Mobile:** React Native, Expo, Flutter
-- **Backend:** Node.js, NestJS, PHP, Laravel, Python
+- **Backend:** Node.js, NestJS, PHP, Laravel, Python, Rust
 - **Design and motion:** Figma, Illustrator, Photoshop, After Effects, DaVinci Resolve
