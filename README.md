@@ -17,6 +17,13 @@ I'm a software engineer and creative designer. I build web and mobile apps, from
 
 Client code stays private, so these links open the case studies and working demos.
 
+## Open-source tools
+
+| Project | Description | Demo |
+| --- | --- | --- |
+| [Mockup Maker](https://github.com/Robxc/mockup-maker) | Browser-based tool for realistic design mockups, with local image processing | [Try it](https://robxc.github.io/mockup-maker/) |
+| [Live Cover](https://github.com/Robxc/live-cover) | Creates interactive project previews and exportable covers from websites, repositories or folders | [Try it](https://robxc.github.io/live-cover/) |
+
 ## What I use
 
 - **Frontend:** JavaScript, TypeScript, React, Next.js, Angular
