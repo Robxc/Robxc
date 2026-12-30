@@ -10,6 +10,7 @@ I'm a software engineer and creative designer. I build web and mobile apps, from
 
 | Project | What I did |
 | --- | --- |
+| [SpaceUI and RehdUI](https://robert-showcase.vercel.app/work/spaceui-rehdui) | UI design and frontend development, with the team at Spacelabs |
 | [Fornax Suites](https://robert-showcase.vercel.app/work/fornax-suites) | UI/UX design and frontend development |
 | [GamePulse](https://robert-showcase.vercel.app/work/gamepulse) | Frontend development, in a collaboration powered by Spacelabs Technology |
 | [Escape to Paradise](https://robert-showcase.vercel.app/work/escape-to-paradise) | Motion graphics |
