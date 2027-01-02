@@ -18,7 +18,7 @@ I'm a software engineer and creative designer. I build web and mobile apps, from
 
 Client code stays private, so these links open the case studies and working demos.
 
-## Open-source tools
+## Free tools
 
 | Project | Description | Demo |
 | --- | --- | --- |
@@ -30,4 +30,4 @@ Client code stays private, so these links open the case studies and working demo
 - **Frontend:** JavaScript, TypeScript, React, Next.js, Angular
 - **Mobile:** React Native, Expo, Flutter
 - **Backend:** Node.js, NestJS, PHP, Laravel, Python, Rust
-- **Design and motion:** Figma, Illustrator, Photoshop, indesign, After Effects, DaVinci Resolve
+- **Design and motion:** Figma, Illustrator, Photoshop, InDesign, After Effects, DaVinci Resolve
